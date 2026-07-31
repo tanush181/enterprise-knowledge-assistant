@@ -143,7 +143,7 @@ def build_graph(retriever):
     graph = StateGraph(GraphState)
     graph.add_node("router", router_node)
     graph.add_node("retrieve", retrieve_node)
-    graph.add_node("answer", answer_node)
+    graph.add_node("generate_answer", answer_node)
     graph.add_node("decline", decline_node)
 
     graph.add_edge(START, "router")
@@ -156,8 +156,8 @@ def build_graph(retriever):
         {"retrieve": "retrieve", "decline": "decline"},
     )
 
-    graph.add_edge("retrieve", "answer")
-    graph.add_edge("answer", END)
+    graph.add_edge("retrieve", "generate_answer")
+    graph.add_edge("generate_answer", END)
     graph.add_edge("decline", END)
 
     return graph.compile()

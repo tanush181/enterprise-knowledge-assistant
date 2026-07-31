@@ -18,7 +18,7 @@ load_dotenv()
 # --- LLM settings ---
 # We use Google Gemini's free tier. Get a free key at https://aistudio.google.com/apikey
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "")
-LLM_MODEL_NAME = "gemini-2.5-flash"  # fast + free-tier friendly
+LLM_MODEL_NAME = "gemini-3.6-flash" # fast + free-tier friendly
 
 # --- Embedding settings ---
 # This model runs LOCALLY on your machine/server - no API key, no cost, no rate limit.
