@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Chroma DB (generated database)
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
